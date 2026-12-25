@@ -1,48 +1,56 @@
-# Hi, I'm Nzanzu Lwanzo 👋
+# Hey, I'm Nzanzu Lwanzo 👋
 
-**Full-Stack Developer | Software Engineer | Creative Technologist**
+**Software Engineer · Writer · Creative Mind**
 
-I'm a developer from the Democratic Republic of the Congo, passionate about building useful, scalable, and thoughtfully designed digital products.
+I'm a developer and writer from the Democratic Republic of the Congo. I build digital products, write stories, explore ideas, and occasionally get lost in a good Hip Hop album.
 
-I enjoy working across the entire development stack — from designing interfaces and building APIs to managing databases, encryption, and deploying applications.
+I enjoy understanding how things work, from designing intuitive interfaces to engineering backend systems, implementing cryptography, and managing infrastructure.
 
-### 🚀 What I'm interested in
+### 🚀 What I'm Exploring
 
-- **Full-stack development:** Building complete web applications.
-- **Backend engineering:** API architecture, authentication, databases, and distributed systems.
-- **Security:** Web Crypto API, RSA, AES-GCM, and end-to-end encryption.
-- **DevOps & Infrastructure:** Docker, Nginx, Linux, CI/CD, and Cloudflare.
-- **UI/UX:** Minimalist interfaces, accessibility, and thoughtful user experiences.
-- **Creative technology:** Combining software, writing, and digital storytelling.
+- 💻 **Software Engineering:** Full-stack development, API design, and system architecture.
+- 🧠 **Data Science & NLP:** Learning data science with the ambition of becoming an expert in Natural Language Processing, particularly for African languages.
+- 🦀 **Rust:** Exploring systems programming, performance, and memory safety.
+- 🔐 **Cybersecurity:** Web Cryptography, RSA, AES-GCM, and secure communication.
+- ⚙️ **DevOps:** Docker, Nginx, Linux, CI/CD, and Cloudflare.
+- ✍️ **Writing:** Literature, storytelling, essays, and digital publishing.
 
 ### 🛠️ Technologies & Tools
 
-| Category | Technologies |
-|---|---|
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend | NestJS, Node.js, Express |
-| Databases | PostgreSQL, Prisma, Redis, Supabase |
-| Infrastructure | Docker, Nginx, Linux, Cloudflare |
-| Deployment | GitHub Actions, OpenNext, Vercel |
-| Security | Web Crypto API, RSA, AES-GCM |
-| Other | Git, Sanity, Firebase, Framer Motion |
+**Programming Languages:** Python · JavaScript · TypeScript · Rust (learning)
 
-### 💡 Things I've been building
+**Frontend:** React · Next.js · Tailwind CSS
+
+**Backend:** Django · Node.js · NestJS · Express · Prisma
+
+**Databases:** PostgreSQL · MySql · Redis · Supabase
+
+**Infrastructure:** Docker · Nginx · Linux · Cloudflare · GitHub Actions
+
+**Other:** Firebase · Sanity · Web Crypto API
+
+### 🔭 Selected Projects
 
 - **Tex** — A messaging application exploring secure communication, cryptography, and real-time notifications.
-- **GreenCheck** — A platform built around initiatives, communities, and engagement.
-- **Fasihi** — An editorial publishing platform inspired by the reading experience of Medium.
-- **Personal Blog** — A space for writing, technology, and ideas.
-- **Writer Portfolio** — My personal space for showcasing my work and creative identity.
+- **GreenCheck** — A platform connecting initiatives and communities.
 
-### ✍️ Beyond Code
+### ✍️ Beyond Programming
 
-I'm also interested in literature, writing, digital publishing, and storytelling. I enjoy exploring the intersection between technology and creativity.
+I'm also an award-winning writer interested in literature, African storytelling, language, and the relationship between culture and identity.
 
-I believe good software should not only work well but also be intuitive, maintainable, and meaningful.
+I speak **Swahili 🇨🇩 · French 🇫🇷 · English 🇬🇧 · Spanish 🇪🇸**.
 
-### 🤝 Let's Connect
+I'm a big music enthusiast, particularly passionate about **Hip Hop**. From lyricism and storytelling to production and cultural influence, there's always something worth appreciating.
 
-I'm always interested in exchanging ideas, collaborating on interesting projects, and learning from other developers.
+### 🌍 Find Me Elsewhere
+
+- 💻 [GitHub](https://github.com/Nzanzu-Lwanzo)
+- 📝 [My Blog](https://blog.olwanzo.org)
+- ✍️ [Writer Portfolio](https://art.olwanzo.org)
+- 🎧 [Spotify](https://open.spotify.com/user/31zwmxrjygt44ds2ptnn2gopfppa?si=990baa648dfd41ea) — *My listening corner* 
+
+---
+
+*Building things with code. Exploring language through AI. Telling stories with words. Finding inspiration in music.*
 
 **Thanks for stopping by!** ⭐
