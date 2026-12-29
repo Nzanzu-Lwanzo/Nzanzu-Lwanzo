@@ -18,10 +18,15 @@ I enjoy understanding how things work, from designing intuitive interfaces to en
 ### Technologies & Tools
 
 **Programming Languages:** Python · JavaScript · TypeScript · Rust (learning)
+
 **Frontend:** React · Next.js · Tailwind CSS
+
 **Backend:** Django · Node.js · NestJS · Express · Prisma
+
 **Databases:** PostgreSQL · MySql · Redis · Supabase
+
 **Infrastructure:** Docker · Nginx · Linux · Cloudflare · GitHub Actions
+
 **Other:** Firebase · Sanity · Web Crypto API
 
 ### Beyond Programming
